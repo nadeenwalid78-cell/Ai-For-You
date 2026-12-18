@@ -1,0 +1,6 @@
+{
+  "name": "AI For You Academy",
+  "description": "Practical AI learning paths and specialized career sessions for everyday life, creative design, and professional workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
